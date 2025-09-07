@@ -1,0 +1,26 @@
+# สร้างโปรเเกรมคำนวณผลรวมคะเเนนโดยป้อนรหัสน.ศ. ชื่อน.ศ. คะเเนนกลางภาค ปลายภาคทางเเป้นพิม
+# เเละเเสดงผลข้อมูลที่ป้อนเเละคะเเนนรวมที่คำนวณได้
+
+print('++++++++++++++++++++++++++')
+print(' โปรเเกรม Score Total ')
+print('++++++++++++++++++++++++++')
+stu_id = input('ป้อนรหัส นศ.: ')
+stu_name = input('ป้อนชื่อ นศ.: ')
+mid_score = input('ป้อนคะเเนนกลางภาค: ')
+final_score = input('ป้อนคะเเนนปลายภาค: ')
+quiz_score = input('ป้อนคะเเนนเก็บ: ')
+print('+++++++++++++++++++++++')
+sum_score = float(mid_score) + float(final_score) + float(quiz_score)
+
+print(f'รหัส น.ศ. {stu_id} ชื่อ {stu_name}')
+print(f'กลางภาค {mid_score} ปลายภาค {final_score} เก็บ {quiz_score} รวมเป็น {sum_score} คะเเนน')
+print('++++++++++++++++++++++++')
+print('รหัส น.ศ.',stu_id,'ชื่อ',stu_name)
+print('กลางภาค', mid_score, 'ปลายภาค', final_score, 'เก็บ', quiz_score, 'รวมเป็น', sum_score, 'คะแนน')
+print('++++++++++++++++++++++++')
+print('รหัส น.ศ. '+stu_id+' ชื่อ '+stu_name)
+print('กลางภาค ' + str(mid_score) + 'ปลายภาค' + str(final_score) + 'เก็บ' + str(quiz_score) + 'รวมเป็น' + str(sum_score) + 'คะแนน')
+print('++++++++++++++++++++++++')
+print('รหัส น.ศ. {} ชื่อ {}'.format(stu_id, stu_name))
+print()
+print('++++++++++++++++++++++++')
